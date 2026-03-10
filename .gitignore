@@ -1,0 +1,9 @@
+# Never commit credentials
+.env
+.env.example
+
+# Ignore archives
+*.zip
+
+# Optional: remove setup script from production
+# setup-ipn.php
